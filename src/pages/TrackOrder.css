@@ -1,0 +1,182 @@
+.track-container {
+  max-width: 800px;
+  margin: 120px auto 80px;
+  padding: 0 24px;
+  min-height: calc(100vh - 200px);
+}
+
+.track-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.track-header h1 {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.order-id {
+  color: var(--text-secondary);
+  font-size: 1.125rem;
+}
+
+.track-status-card {
+  background: var(--surface-color);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+}
+
+.status-header {
+  margin-bottom: 40px;
+}
+
+.status-header h2 {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.status-header p {
+  color: var(--text-secondary);
+}
+
+.progress-container {
+  position: relative;
+  margin-bottom: 60px;
+}
+
+.progress-bar-bg {
+  height: 8px;
+  background: rgba(0,0,0,0.05);
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: var(--accent-color);
+  border-radius: 4px;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.progress-steps {
+  display: flex;
+  justify-content: space-between;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  position: relative;
+  z-index: 2;
+  width: 80px;
+}
+
+.step-icon {
+  width: 40px;
+  height: 40px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(0,0,0,0.1);
+  transition: all 0.3s;
+}
+
+.step.completed .step-icon {
+  background: var(--accent-color);
+  border-color: var(--accent-color);
+  color: white;
+}
+
+.step.active .step-icon {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+}
+
+.step span {
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.truck-animation {
+  position: relative;
+  margin-top: -120px;
+  margin-bottom: 80px;
+  transform: translateX(-16px);
+  z-index: 1;
+}
+
+.tracking-details h3 {
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+}
+
+.timeline {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.timeline li {
+  position: relative;
+  padding-left: 24px;
+  border-left: 2px solid rgba(0,0,0,0.1);
+}
+
+.timeline li::before {
+  content: '';
+  position: absolute;
+  left: -6px;
+  top: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--text-secondary);
+}
+
+.timeline li:first-child::before {
+  background: var(--accent-color);
+  box-shadow: 0 0 0 4px rgba(225, 6, 28, 0.2);
+}
+
+.timeline .time {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.timeline .event {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .track-status-card {
+    padding: 24px;
+  }
+  
+  .step span {
+    font-size: 0.75rem;
+  }
+  
+  .step-icon {
+    width: 32px;
+    height: 32px;
+  }
+}

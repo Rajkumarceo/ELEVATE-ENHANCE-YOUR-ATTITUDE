@@ -1,0 +1,206 @@
+.pdp-container {
+  max-width: 1200px;
+  margin: 120px auto 80px;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+
+.pdp-image-section {
+  background-color: var(--surface-color);
+  border-radius: 12px;
+  overflow: hidden;
+  aspect-ratio: 3/4;
+}
+
+.pdp-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.pdp-info-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.pdp-title {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+}
+
+.pdp-meta {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.pdp-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.pdp-sku {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.pdp-price-container {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.pdp-current-price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--accent-color);
+}
+
+.pdp-original-price {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  text-decoration: line-through;
+}
+
+.pdp-discount-badge {
+  background-color: var(--accent-color);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+
+.pdp-description {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin-bottom: 40px;
+}
+
+.pdp-options {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.pdp-option-group h3 {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+  letter-spacing: 0.05em;
+}
+
+.pdp-sizes, .pdp-colors {
+  display: flex;
+  gap: 12px;
+}
+
+.size-btn {
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--mako-color);
+  background: transparent;
+  color: var(--text-primary);
+  font-weight: 600;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.size-btn:hover, .size-btn.active {
+  border-color: var(--text-primary);
+  background: var(--text-primary);
+  color: white;
+}
+
+.color-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  outline: 1px solid var(--mako-color);
+  outline-offset: 2px;
+  transition: all 0.2s;
+}
+
+.color-btn:hover {
+  outline-color: var(--text-primary);
+}
+
+.pdp-actions {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.btn-add-cart {
+  flex: 1;
+  padding: 16px 0;
+  border: 1px solid var(--text-primary);
+  background: transparent;
+  color: var(--text-primary);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  border-radius: 4px;
+  transition: all 0.3s;
+}
+
+.btn-add-cart:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.btn-buy-now {
+  flex: 1;
+  padding: 16px 0;
+  background: var(--accent-color);
+  color: white;
+  border: none;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  border-radius: 4px;
+  box-shadow: 0 4px 14px rgba(225, 6, 28, 0.3);
+  transition: all 0.3s;
+}
+
+.btn-buy-now:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(225, 6, 28, 0.4);
+}
+
+.pdp-features {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.pdp-feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 900px) {
+  .pdp-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-top: 100px;
+  }
+}
